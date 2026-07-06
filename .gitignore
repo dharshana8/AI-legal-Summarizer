@@ -1,0 +1,20 @@
+# Environment variables - NEVER commit this
+.env
+
+# Large data & model files
+*.csv
+*.pkl
+*.npz
+*.png
+supreme_court_judgments/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+env/
+.venv/

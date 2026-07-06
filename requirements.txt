@@ -1,0 +1,11 @@
+streamlit
+transformers
+torch
+scikit-learn
+pandas
+numpy
+scipy
+joblib
+tqdm
+pymupdf
+python-dotenv
